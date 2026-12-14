@@ -2,12 +2,12 @@
 
 Static homepage and privacy notice for the personal-use **Proxmox Backups** Google OAuth client. This repository contains no backup engine, credentials, archive data or private infrastructure inventory.
 
-- Homepage: https://prox.xanderxx.xyz/
-- Privacy policy: https://prox.xanderxx.xyz/privacy/
+- Homepage: https://backups.xanderxx.xyz/
+- Privacy policy: https://backups.xanderxx.xyz/privacy/
 
 ## Hosting
 
-GitHub Pages publishes the repository root from `main`; `.nojekyll` disables Jekyll processing. `CNAME` binds only `prox.xanderxx.xyz`. No JavaScript, build dependencies, analytics, login forms, external fonts or secret-bearing configuration is needed.
+GitHub Pages publishes the repository root from `main`; `.nojekyll` disables Jekyll processing. `CNAME` binds only `backups.xanderxx.xyz`. No JavaScript, build dependencies, analytics, login forms, external fonts or secret-bearing configuration is needed.
 
 Preview: `python3 -m http.server 8080 --bind 127.0.0.1`, then visit the homepage and `/privacy/`. This is a local static preview, not a backup or OAuth server.
 
